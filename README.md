@@ -88,6 +88,14 @@ I'm a **B.Tech Computer Science & Engineering** student at **KL University** (Cl
   <img src="https://streak-stats.demolab.com/?user=pepetihemanthkumar-cyber&hide_border=true&background=00000000&ring=38BDF8&fire=22C55E&currStreakLabel=38BDF8&sideLabels=64748B&dates=64748B&currStreakNum=64748B&sideNums=64748B" alt="GitHub Streak" />
 </div>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pepetihemanthkumar-cyber/pepetihemanthkumar-cyber/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pepetihemanthkumar-cyber/pepetihemanthkumar-cyber/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Graph Snake" src="https://raw.githubusercontent.com/pepetihemanthkumar-cyber/pepetihemanthkumar-cyber/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
 ---
 
 ### Connect
