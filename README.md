@@ -24,22 +24,50 @@
 
 I'm a **B.Tech Computer Science & Engineering** student at **KL University** (Class of 2028) based in **Guntur, Andhra Pradesh, India**, focused on building **reliable, end-to-end software systems** — from distributed **Java / Spring Boot** microservices and **PostgreSQL** data models to modern **Next.js / React / TypeScript** interfaces and **local-first desktop apps**.
 
-- **Education:** B.Tech in CSE — Koneru Lakshmaiah Education Foundation (KL University), 2028
-- **Location:** Vaddeswaram, Guntur, Andhra Pradesh, India
-- **What I build:** Full-stack web platforms, microservices architectures, observability & developer tooling, and secure cross-platform software.
-- **Engineering focus:** Clean architecture, stateless JWT & webhook security, concurrency-safe database design, Dockerized deployments, and automated testing.
-- **Currently:** Open to **Software Engineering / Full-Stack / Backend Engineering** internships and opportunities.
+| Education | Location | Focus | Availability |
+| :--- | :--- | :--- | :--- |
+| B.Tech CSE — **KL University** (2028) | Vaddeswaram, Guntur, AP, India | Full-Stack · Microservices · Dev Tooling | Open to **SWE / Full-Stack / Backend** internships & roles |
 
 ---
 
 ### Featured Projects
 
-| Project | Description | Tech Stack | Highlights |
-| :--- | :--- | :--- | :--- |
-| **[BugPilot Studio](https://github.com/pepetihemanthkumar-cyber/BugPilot-Studio)** | Full-stack error intelligence, live API/URL testing, codebase scanning, and AI root-cause triage platform. | `Next.js 16` `TypeScript` `Prisma` `PostgreSQL` `Docker` | Grouped issues & secret-redacted logs, P95 performance spans, signed GitHub webhooks (`X-Hub-Signature-256`), API key rotation, automated `bugpilot/fix-*` PR proposals. |
-| **[VAYRO](https://github.com/pepetihemanthkumar-cyber/VAYROFULL)** | Cloud-native microservices vehicle rental & fleet lifecycle management platform. | `Java 21` `Spring Boot 3.4` `Spring Cloud` `React 19` `PostgreSQL` `Docker` | API Gateway + Eureka service discovery, stateless HMAC-SHA256 JWT auth, zero-overlap booking guarantees (`[start, end)`), async PDF invoice generation. |
-| **[NearShare](https://github.com/pepetihemanthkumar-cyber/airdrop)** | Local-first, end-to-end encrypted file transfer app for desktop and web. | `Tauri v2` `Rust` `React 19` `TypeScript` `Vite` | Zero-config LAN discovery, ECDH P-256 + AES-256-GCM streaming encryption, crash-safe resumable transfers, **820 automated tests**. |
-| **[SmartCity](https://github.com/pepetihemanthkumar-cyber/SmartCity)** ([Backend](https://github.com/pepetihemanthkumar-cyber/smartcity-backend-)) | Full-stack civic issue reporting & city services platform with interactive maps and decoupled REST API. | `Java 17` `Spring Boot 3` `React 18` `PostgreSQL` `Leaflet` `Docker` | Stateless JWT & Google OAuth auth, issue CRUD & status lifecycle, interactive Leaflet heatmaps, Recharts analytics. |
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/pepetihemanthkumar-cyber/BugPilot-Studio">
+          <img src="./assets/projects/bugpilot-studio.svg" alt="BugPilot Studio architecture" width="100%" />
+        </a>
+        <br />
+        <sub><strong><a href="https://github.com/pepetihemanthkumar-cyber/BugPilot-Studio">BugPilot Studio →</a></strong> Live HTTP/URL probing, grouped issues, P95 performance spans, AI root-cause triage, and automated <code>bugpilot/fix-*</code> pull requests.</sub>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/pepetihemanthkumar-cyber/VAYROFULL">
+          <img src="./assets/projects/vayro.svg" alt="VAYRO microservices architecture" width="100%" />
+        </a>
+        <br />
+        <sub><strong><a href="https://github.com/pepetihemanthkumar-cyber/VAYROFULL">VAYRO →</a></strong> Cloud-native fleet &amp; vehicle rental platform with Spring Cloud Eureka, API Gateway, stateless JWT security, and zero-overlap booking guarantees.</sub>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/pepetihemanthkumar-cyber/airdrop">
+          <img src="./assets/projects/nearshare.svg" alt="NearShare E2E encrypted transfer pipeline" width="100%" />
+        </a>
+        <br />
+        <sub><strong><a href="https://github.com/pepetihemanthkumar-cyber/airdrop">NearShare →</a></strong> Local-first file transfer for desktop &amp; web with ECDH P-256 + AES-256-GCM streaming encryption, resumable transfers, and <strong>820 automated tests</strong>.</sub>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/pepetihemanthkumar-cyber/SmartCity">
+          <img src="./assets/projects/smartcity.svg" alt="SmartCity full-stack platform flow" width="100%" />
+        </a>
+        <br />
+        <sub><strong><a href="https://github.com/pepetihemanthkumar-cyber/SmartCity">SmartCity</a> · <a href="https://github.com/pepetihemanthkumar-cyber/smartcity-backend-">Backend →</a></strong> Civic issue reporting with Leaflet heatmaps, Google OAuth, Recharts dashboards, and a Dockerized Spring Boot 3 REST API.</sub>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
@@ -74,6 +102,14 @@ I'm a **B.Tech Computer Science & Engineering** student at **KL University** (Cl
   <img src="https://img.shields.io/badge/Git_%26_GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Git and GitHub" />
   <img src="https://img.shields.io/badge/REST_APIs-0284C7?style=flat-square&logo=fastapi&logoColor=white" alt="REST APIs" />
 </p>
+
+---
+
+### How I Build
+
+- **Architecture:** Clean separation across API gateways, domain services, typed frontends, and containerized deployments.
+- **Security:** Stateless JWT auth, Google OAuth verification, HMAC-signed webhooks (`X-Hub-Signature-256`), ECDH + AES-256-GCM encryption, and environment-based secrets.
+- **Reliability:** Concurrency-safe database constraints, secret-redacted logging, durable checkpoints, and automated test suites.
 
 ---
 
