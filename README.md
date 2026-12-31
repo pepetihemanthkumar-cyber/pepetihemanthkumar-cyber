@@ -1,143 +1,70 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img alt="Pepeti Hemanth Kumar — Full-Stack & Software Engineer" src="./assets/header-dark.svg" width="100%" />
-  </picture>
-</div>
+# Pepeti Hemanth Kumar
+
+**Software Engineer · Full-Stack & Backend**  
+B.Tech in Computer Science & Engineering, [KL University](https://www.kluniversity.in/) (Class of 2028) · Vaddeswaram, Guntur, Andhra Pradesh, India
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hemanth--kumar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hemanth-kumar-0b9820330/)
+[![Email](https://img.shields.io/badge/Email-pepetihemanthkumar%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:pepetihemanthkumar@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-pepetihemanthkumar--cyber-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/pepetihemanthkumar-cyber)
+
+---
+
+I build end-to-end software systems — distributed **Java / Spring Boot** services, **Next.js / React / TypeScript** web applications, **PostgreSQL** data models, and local-first desktop tools. Currently looking for **Software Engineering / Full-Stack / Backend** internships and opportunities.
+
+---
+
+### Selected Projects
+
+#### [BugPilot Studio](https://github.com/pepetihemanthkumar-cyber/BugPilot-Studio)
+Full-stack error intelligence, live API/URL testing, codebase scanning, and AI root-cause triage platform.
+- **Stack:** Next.js 16 · TypeScript · Prisma · PostgreSQL · Docker
+- **Highlights:** HTTP endpoint probing (`/dashboard/test-lab`), grouped issues & secret-redacted logs, P95 performance spans, session replay timelines, HMAC-signed GitHub webhooks (`X-Hub-Signature-256`), SDK key rotation, and automated `bugpilot/fix-*` pull requests.
+
+#### [VAYRO](https://github.com/pepetihemanthkumar-cyber/VAYROFULL)
+Cloud-native microservices platform for vehicle rental and fleet lifecycle management.
+- **Stack:** Java 21 · Spring Boot 3.4 · Spring Cloud · React 19 · PostgreSQL · Docker
+- **Highlights:** Decoupled Auth, Catalogue, Reservation, and Notification services behind Spring Cloud API Gateway and Eureka; stateless HMAC-SHA256 JWT auth; interval overlap prevention (`[start, end)`) at the repository layer to eliminate double-bookings; async PDF invoice generation.
+
+#### [NearShare](https://github.com/pepetihemanthkumar-cyber/airdrop)
+Local-first, end-to-end encrypted file transfer application for desktop and web.
+- **Stack:** Tauri v2 · Rust · React 19 · TypeScript · Vite
+- **Highlights:** Zero-configuration LAN discovery, ECDH P-256 + AES-256-GCM authenticated streaming encryption, crash-safe resumable checkpoints, native system tray integration, and a deterministic test suite of **820 automated tests**.
+
+#### [SmartCity](https://github.com/pepetihemanthkumar-cyber/SmartCity) · [Backend](https://github.com/pepetihemanthkumar-cyber/smartcity-backend-)
+Full-stack civic issue reporting and city services portal with a decoupled REST API.
+- **Stack:** Java 17 · Spring Boot 3.3 · Spring Security · React 18 · Leaflet · PostgreSQL · Docker
+- **Highlights:** Email/password and Google OAuth authentication with stateless JWT, role-based endpoints, full issue CRUD and status lifecycle, interactive Leaflet heatmaps, Recharts analytics, and Dockerized backend deployment.
+
+---
+
+### Skills
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | Java, TypeScript, JavaScript, Rust, SQL, HTML, CSS |
+| **Frontend & Desktop** | React 19, Next.js 16, Vite, React Router, Tauri v2, Leaflet, Recharts |
+| **Backend & Security** | Spring Boot 3, Spring Cloud (Eureka, API Gateway), Spring Security, Prisma, REST APIs, JWT, Google OAuth, HMAC Webhooks |
+| **Data & Infrastructure** | PostgreSQL, Docker, Docker Compose, Maven, Git, GitHub Actions |
+
+---
+
+### GitHub Activity
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hemanth-kumar-0b9820330/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:pepetihemanthkumar@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/pepetihemanthkumar-cyber">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=pepetihemanthkumar-cyber&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=8B949E&text_color=8B949E&rank_icon=github" alt="GitHub Stats" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pepetihemanthkumar-cyber&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=8B949E&langs_count=6" alt="Top Languages" />
 </p>
 
-<br />
-
-### About Me
-
-I'm a **B.Tech Computer Science & Engineering** student at **KL University** (Class of 2028) based in **Guntur, Andhra Pradesh, India**, focused on building **reliable, end-to-end software systems** — from distributed **Java / Spring Boot** microservices and **PostgreSQL** data models to modern **Next.js / React / TypeScript** interfaces and **local-first desktop apps**.
-
-| Education | Location | Focus | Availability |
-| :--- | :--- | :--- | :--- |
-| B.Tech CSE — **KL University** (2028) | Vaddeswaram, Guntur, AP, India | Full-Stack · Microservices · Dev Tooling | Open to **SWE / Full-Stack / Backend** internships & roles |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pepetihemanthkumar-cyber/pepetihemanthkumar-cyber/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pepetihemanthkumar-cyber/pepetihemanthkumar-cyber/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Graph" src="https://raw.githubusercontent.com/pepetihemanthkumar-cyber/pepetihemanthkumar-cyber/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
 
 ---
 
-### Featured Projects
+### Contact
 
-<div align="center">
-  <table>
-    <tr>
-      <td width="50%" valign="top">
-        <a href="https://github.com/pepetihemanthkumar-cyber/BugPilot-Studio">
-          <img src="./assets/projects/bugpilot-studio.svg" alt="BugPilot Studio architecture" width="100%" />
-        </a>
-        <br />
-        <sub><strong><a href="https://github.com/pepetihemanthkumar-cyber/BugPilot-Studio">BugPilot Studio →</a></strong> Live HTTP/URL probing, grouped issues, P95 performance spans, AI root-cause triage, and automated <code>bugpilot/fix-*</code> pull requests.</sub>
-      </td>
-      <td width="50%" valign="top">
-        <a href="https://github.com/pepetihemanthkumar-cyber/VAYROFULL">
-          <img src="./assets/projects/vayro.svg" alt="VAYRO microservices architecture" width="100%" />
-        </a>
-        <br />
-        <sub><strong><a href="https://github.com/pepetihemanthkumar-cyber/VAYROFULL">VAYRO →</a></strong> Cloud-native fleet &amp; vehicle rental platform with Spring Cloud Eureka, API Gateway, stateless JWT security, and zero-overlap booking guarantees.</sub>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <a href="https://github.com/pepetihemanthkumar-cyber/airdrop">
-          <img src="./assets/projects/nearshare.svg" alt="NearShare E2E encrypted transfer pipeline" width="100%" />
-        </a>
-        <br />
-        <sub><strong><a href="https://github.com/pepetihemanthkumar-cyber/airdrop">NearShare →</a></strong> Local-first file transfer for desktop &amp; web with ECDH P-256 + AES-256-GCM streaming encryption, resumable transfers, and <strong>820 automated tests</strong>.</sub>
-      </td>
-      <td width="50%" valign="top">
-        <a href="https://github.com/pepetihemanthkumar-cyber/SmartCity">
-          <img src="./assets/projects/smartcity.svg" alt="SmartCity full-stack platform flow" width="100%" />
-        </a>
-        <br />
-        <sub><strong><a href="https://github.com/pepetihemanthkumar-cyber/SmartCity">SmartCity</a> · <a href="https://github.com/pepetihemanthkumar-cyber/smartcity-backend-">Backend →</a></strong> Civic issue reporting with Leaflet heatmaps, Google OAuth, Recharts dashboards, and a Dockerized Spring Boot 3 REST API.</sub>
-      </td>
-    </tr>
-  </table>
-</div>
-
----
-
-### Technical Skills
-
-<p>
-  <strong>Languages</strong><br />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-</p>
-
-<p>
-  <strong>Frontend &amp; Desktop</strong><br />
-  <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=111111" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tauri_v2-24C8D8?style=flat-square&logo=tauri&logoColor=111111" alt="Tauri" />
-</p>
-
-<p>
-  <strong>Backend, Data &amp; DevOps</strong><br />
-  <img src="https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Cloud" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git_%26_GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Git and GitHub" />
-  <img src="https://img.shields.io/badge/REST_APIs-0284C7?style=flat-square&logo=fastapi&logoColor=white" alt="REST APIs" />
-</p>
-
----
-
-### How I Build
-
-- **Architecture:** Clean separation across API gateways, domain services, typed frontends, and containerized deployments.
-- **Security:** Stateless JWT auth, Google OAuth verification, HMAC-signed webhooks (`X-Hub-Signature-256`), ECDH + AES-256-GCM encryption, and environment-based secrets.
-- **Reliability:** Concurrency-safe database constraints, secret-redacted logging, durable checkpoints, and automated test suites.
-
----
-
-### GitHub Overview
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pepetihemanthkumar-cyber&show_icons=true&hide_border=true&theme=transparent&title_color=38BDF8&icon_color=6366F1&text_color=64748B&rank_icon=github" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pepetihemanthkumar-cyber&layout=compact&hide_border=true&theme=transparent&title_color=38BDF8&text_color=64748B&langs_count=6" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=pepetihemanthkumar-cyber&hide_border=true&background=00000000&ring=38BDF8&fire=22C55E&currStreakLabel=38BDF8&sideLabels=64748B&dates=64748B&currStreakNum=64748B&sideNums=64748B" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pepetihemanthkumar-cyber/pepetihemanthkumar-cyber/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pepetihemanthkumar-cyber/pepetihemanthkumar-cyber/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Graph Snake" src="https://raw.githubusercontent.com/pepetihemanthkumar-cyber/pepetihemanthkumar-cyber/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
-</div>
-
----
-
-### Connect
-
-- **LinkedIn:** [hemanth-kumar-0b9820330](https://www.linkedin.com/in/hemanth-kumar-0b9820330/)
+- **LinkedIn:** [linkedin.com/in/hemanth-kumar-0b9820330](https://www.linkedin.com/in/hemanth-kumar-0b9820330/)
 - **Email:** [pepetihemanthkumar@gmail.com](mailto:pepetihemanthkumar@gmail.com)
-- **GitHub:** [@pepetihemanthkumar-cyber](https://github.com/pepetihemanthkumar-cyber)
-
-<sub>Open to collaborating on full-stack, backend, and developer-tooling projects. Always happy to connect regarding software engineering internships and roles.</sub>
+- **GitHub:** [github.com/pepetihemanthkumar-cyber](https://github.com/pepetihemanthkumar-cyber)
