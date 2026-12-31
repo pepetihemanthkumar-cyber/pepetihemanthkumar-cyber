@@ -6,15 +6,29 @@
   </picture>
 </div>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/hemanth-kumar-0b9820330/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:pepetihemanthkumar@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/pepetihemanthkumar-cyber">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
 <br />
 
 ### About Me
 
-I'm a software engineer focused on building **reliable, end-to-end systems** — from distributed **Java / Spring Boot** microservices and **PostgreSQL** data models to modern **Next.js / React / TypeScript** interfaces and **local-first desktop apps**.
+I'm a **B.Tech Computer Science & Engineering** student at **KL University** (Class of 2028) based in **Guntur, Andhra Pradesh, India**, focused on building **reliable, end-to-end software systems** — from distributed **Java / Spring Boot** microservices and **PostgreSQL** data models to modern **Next.js / React / TypeScript** interfaces and **local-first desktop apps**.
 
+- **Education:** B.Tech in CSE — Koneru Lakshmaiah Education Foundation (KL University), 2028
+- **Location:** Vaddeswaram, Guntur, Andhra Pradesh, India
 - **What I build:** Full-stack web platforms, microservices architectures, observability & developer tooling, and secure cross-platform software.
 - **Engineering focus:** Clean architecture, stateless JWT & webhook security, concurrency-safe database design, Dockerized deployments, and automated testing.
-- **Currently:** Exploring opportunities in **Software Engineering / Full-Stack Development / Backend Engineering** (internships & full-time roles).
+- **Currently:** Open to **Software Engineering / Full-Stack / Backend Engineering** internships and opportunities.
 
 ---
 
@@ -78,6 +92,8 @@ I'm a software engineer focused on building **reliable, end-to-end systems** —
 
 ### Connect
 
+- **LinkedIn:** [hemanth-kumar-0b9820330](https://www.linkedin.com/in/hemanth-kumar-0b9820330/)
+- **Email:** [pepetihemanthkumar@gmail.com](mailto:pepetihemanthkumar@gmail.com)
 - **GitHub:** [@pepetihemanthkumar-cyber](https://github.com/pepetihemanthkumar-cyber)
 
-<sub>Open to collaborating on full-stack, backend, and developer-tooling projects. Always happy to connect regarding software engineering roles.</sub>
+<sub>Open to collaborating on full-stack, backend, and developer-tooling projects. Always happy to connect regarding software engineering internships and roles.</sub>
