@@ -69,8 +69,16 @@ Full-stack civic issue reporting and city services portal with a decoupled REST 
 ### GitHub Activity
 
 <p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=pepetihemanthkumar-cyber&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=8B949E&text_color=8B949E&rank_icon=github" alt="GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pepetihemanthkumar-cyber&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=8B949E&langs_count=6" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pepetihemanthkumar-cyber/pepetihemanthkumar-cyber/output/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pepetihemanthkumar-cyber/pepetihemanthkumar-cyber/output/stats-light.svg" />
+    <img width="49%" src="https://raw.githubusercontent.com/pepetihemanthkumar-cyber/pepetihemanthkumar-cyber/output/stats-dark.svg" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pepetihemanthkumar-cyber/pepetihemanthkumar-cyber/output/top-langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pepetihemanthkumar-cyber/pepetihemanthkumar-cyber/output/top-langs-light.svg" />
+    <img width="49%" src="https://raw.githubusercontent.com/pepetihemanthkumar-cyber/pepetihemanthkumar-cyber/output/top-langs-dark.svg" alt="Most Used Languages" />
+  </picture>
 </p>
 
 <picture>
