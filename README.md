@@ -35,7 +35,7 @@ B.Tech in Computer Science & Engineering, [KL University](https://www.kluniversi
   <a href="#skills">Skills</a> ·
   <a href="#core-strengths">Strengths</a> ·
   <a href="#github-activity">Activity</a> ·
-  <a href="#contact">Contact</a>
+  <a href="#connect">Connect</a>
 </p>
 
 ---
@@ -133,9 +133,9 @@ Full-stack civic issue reporting and city services portal with a decoupled REST 
 
 ---
 
-### Skills
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./images/sparkle-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./images/sparkle-light.svg" /><img src="./images/sparkle-dark.svg" width="18" height="18" align="top" alt="" /></picture> Skills
 
-#### Languages
+#### <picture><source media="(prefers-color-scheme: dark)" srcset="./images/sparkle-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./images/sparkle-light.svg" /><img src="./images/sparkle-dark.svg" width="18" height="18" align="top" alt="" /></picture> Languages
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,ts,js,rust,postgres,html,css&theme=dark" />
@@ -144,7 +144,7 @@ Full-stack civic issue reporting and city services portal with a decoupled REST 
   </picture>
 </p>
 
-#### Frontend, Backend & Tools
+#### <picture><source media="(prefers-color-scheme: dark)" srcset="./images/sparkle-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./images/sparkle-light.svg" /><img src="./images/sparkle-dark.svg" width="18" height="18" align="top" alt="" /></picture> Frontend, Backend & Tools
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,vite,tauri,spring,prisma,docker,maven,git,githubactions&theme=dark" />
@@ -193,7 +193,7 @@ Full-stack civic issue reporting and city services portal with a decoupled REST 
 
 ---
 
-### Contact
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./images/sparkle-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./images/sparkle-light.svg" /><img src="./images/sparkle-dark.svg" width="18" height="18" align="top" alt="" /></picture> Connect
 
 I'm open to **Software Engineering**, **Full-Stack**, and **Backend Engineering** internships and opportunities, as well as collaborating on interesting open-source projects.
 
