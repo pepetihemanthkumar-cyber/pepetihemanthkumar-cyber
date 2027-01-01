@@ -3,9 +3,30 @@
 **Software Engineer · Full-Stack & Backend**  
 B.Tech in Computer Science & Engineering, [KL University](https://www.kluniversity.in/) (Class of 2028) · Vaddeswaram, Guntur, Andhra Pradesh, India
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hemanth--kumar-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAgMS0yLjA2My0yLjA2NSAyLjA2NCAyLjA2NCAwIDEgMSAyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/hemanth-kumar-0b9820330/)
-[![Email](https://img.shields.io/badge/Email-pepetihemanthkumar%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:pepetihemanthkumar@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-pepetihemanthkumar--cyber-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/pepetihemanthkumar-cyber)
+<p>
+  <a href="https://www.linkedin.com/in/hemanth-kumar-0b9820330/" target="_blank" rel="noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linkedin&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linkedin&theme=light" />
+      <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" width="44" height="44" />
+    </picture>
+  </a>&nbsp;
+  <a href="mailto:pepetihemanthkumar@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gmail&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gmail&theme=light" />
+      <img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Gmail" width="44" height="44" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/pepetihemanthkumar-cyber" target="_blank" rel="noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=github&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=github&theme=light" />
+      <img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" width="44" height="44" />
+    </picture>
+  </a>
+</p>
+
 ![Open to Work](https://img.shields.io/badge/Status-Open_to_SWE_Internships_%26_Roles-238636?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iMiIgeT0iNyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE0IiByeD0iMiIgcnk9IjIiLz48cGF0aCBkPSJNMTYgMjFWNWEyIDIgMCAwIDAtMi0yaC00YTIgMiAwIDAgMC0yIDJ2MTYiLz48L3N2Zz4%3D)
 
 <p>
@@ -114,6 +135,24 @@ Full-stack civic issue reporting and city services portal with a decoupled REST 
 
 ### Skills
 
+#### Languages
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,ts,js,rust,postgres,html,css&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,ts,js,rust,postgres,html,css&theme=light" />
+    <img src="https://skillicons.dev/icons?i=java,ts,js,rust,postgres,html,css&theme=dark" alt="Languages" />
+  </picture>
+</p>
+
+#### Frontend, Backend & Tools
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,vite,tauri,spring,prisma,docker,maven,git,githubactions&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,vite,tauri,spring,prisma,docker,maven,git,githubactions&theme=light" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tauri,spring,prisma,docker,maven,git,githubactions&theme=dark" alt="Frontend, Backend & Tools" />
+  </picture>
+</p>
+
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | Java, TypeScript, JavaScript, Rust, SQL, HTML, CSS |
@@ -157,6 +196,30 @@ Full-stack civic issue reporting and city services portal with a decoupled REST 
 ### Contact
 
 I'm open to **Software Engineering**, **Full-Stack**, and **Backend Engineering** internships and opportunities, as well as collaborating on interesting open-source projects.
+
+<p>
+  <a href="https://www.linkedin.com/in/hemanth-kumar-0b9820330/" target="_blank" rel="noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linkedin&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linkedin&theme=light" />
+      <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" width="48" height="48" />
+    </picture>
+  </a>&nbsp;&nbsp;
+  <a href="mailto:pepetihemanthkumar@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gmail&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gmail&theme=light" />
+      <img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Gmail" width="48" height="48" />
+    </picture>
+  </a>&nbsp;&nbsp;
+  <a href="https://github.com/pepetihemanthkumar-cyber" target="_blank" rel="noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=github&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=github&theme=light" />
+      <img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" width="48" height="48" />
+    </picture>
+  </a>
+</p>
 
 - **LinkedIn:** [linkedin.com/in/hemanth-kumar-0b9820330](https://www.linkedin.com/in/hemanth-kumar-0b9820330/)
 - **Email:** [pepetihemanthkumar@gmail.com](mailto:pepetihemanthkumar@gmail.com)
